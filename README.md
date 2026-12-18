@@ -9,8 +9,8 @@ Follow the step by step instructions provided in the notebook, that go in more d
 ## Installation
 
 ```bash
-git clone https://github.com/g-reg21/facial-emotion-to-abstract-art.git
-cd facial-emotion-to-abstract-art
+git clone https://github.com/g-reg21/exoplanet-search-pipeline.git
+cd exoplanet-search-pipeline
 
 python -m venv venv
 source venv/bin/activate        # Windows: venv\Scripts\activate
